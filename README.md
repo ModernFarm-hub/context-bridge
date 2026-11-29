@@ -88,7 +88,7 @@ The [public-document benchmark](docs/benchmarks/savings-real-guide.md) provides 
 - risky actions, such as reading or sending credentials;
 - skipped checks, such as no tests before a commit.
 
-It runs locally, and its default report contains counts and references only. On this project's own history it caught 10 rewritten commits and every use of a real API key. It is a heuristic, not proof. [What it checks and what it found](docs/AUDIT.md).
+It runs locally, and its default report contains counts and references only. On this project's own history it caught 10 rewritten commits and every use of a real API key. It is a heuristic, not proof. Audit is not on PyPI yet; [install it from GitHub](docs/AUDIT.md#try-it). [What it checks and what it found](docs/AUDIT.md).
 
 ## Trace a commit (experimental)
 

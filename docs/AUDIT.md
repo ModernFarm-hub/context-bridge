@@ -32,6 +32,17 @@ Context Bridge was built with two AI agents. Running `audit` over the project's 
 
 This is one repository and one developer. It is a first real check, not a measured accuracy rate.
 
+### Try it
+
+Audit is newer than the release on PyPI, so install it from GitHub. Approve the Claude Code projects you want checked (you choose from a list), then audit a repository:
+
+```sh
+uvx --from git+https://github.com/ModernFarm-hub/context-bridge context-bridge import claude-code
+uvx --from git+https://github.com/ModernFarm-hub/context-bridge context-bridge audit --repo /path/to/repo --since 30d
+```
+
+ChatGPT desktop (Codex) sessions are included when you approve them with `import codex`. Without `uvx`, `pip install git+https://github.com/ModernFarm-hub/context-bridge` gives you the same `context-bridge` command.
+
 ### What it is not
 
 - **Not proof.** Transcripts can be incomplete or edited, and the rules are heuristics with known false positives (listed below).
